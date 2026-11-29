@@ -24,3 +24,5 @@ How to Build and Run
 1. Open the project in Unity.
 2. Build the game.
 3. Run the game.
+   
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/1212f204-ec96-4838-a7d6-a1bbff4394b6" />
